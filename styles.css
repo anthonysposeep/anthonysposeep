@@ -86,3 +86,9 @@ h1 { font-size: clamp(4.5rem,10vw,8rem); line-height: .85; font-weight: 400; mar
   .home-portrait { max-width: 280px; }
 }
 @media (max-width: 560px) { .nav { gap: .8rem; font-size: .85rem; } .nav a:nth-child(2),.nav a:nth-child(3) { display: none; } .about-content { grid-template-columns: 1fr; } .about-cat { max-width: 320px; aspect-ratio: 4/5; } .footer-wrap { flex-direction: column; } }
+/* Brand marks only: preserve the original editorial layout. */
+.wordmark{display:inline-flex;align-items:center;gap:.47rem}
+.wordmark::before{content:"";width:29px;height:29px;flex:none;background:url("brand-author-icon.png") center/contain no-repeat;border-radius:3px}
+.home-hero{position:relative;isolation:isolate}
+.home-hero::before{content:"";position:absolute;right:1.5%;top:3.5%;width:clamp(90px,14vw,172px);aspect-ratio:1;background:url("brand-author.webp") center/contain no-repeat;mix-blend-mode:screen;opacity:.17;pointer-events:none;z-index:-1}
+@media(max-width:640px){.wordmark::before{width:22px;height:22px}.wordmark{gap:.25rem}.home-hero::before{width:75px;top:1.5%;right:0;opacity:.13}}
